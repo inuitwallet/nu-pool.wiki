@@ -16,6 +16,8 @@ More information on the maths involved in this process are available in the disc
 
 There is currently one liquidity pool in full operation. It is run by [me](https://discuss.nubits.com/users/woolly_sammoth/activity) and [Willy](https://discuss.nubits.com/users/willy/activity) on [nupool.net](https://nupool.net). There are other pools being lined up but for those who want to get involved now, NuPool is the pool to choose.
 
+![NuPool Logo](https://nupool.net/data/_uploaded/image/0jsZCU8.jpg)
+
 NuPool is currently operating on [Bittrex](http://bittrex.comMarket/?MarketName=BTC-NBT) and [Poloniex](https://www.poloniex.com/exchange#btc_nbt) with a liquidity target of **35,000** NBT on each exchange, split equally between buy and sell wals on the NBT/BTC pair.   
 The compensation available through NuPool is **0.3%** per day, a total return of **9%** for the 30 days of the operation.  
   
