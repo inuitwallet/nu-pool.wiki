@@ -27,6 +27,7 @@ The pool software itself doesn;t need any specialised hardware and will run quit
 To make things easier and to help keep an eye on your pool account, I have created a desktop application called Plunge. This interacts with the central server to display your pool statistics. You can even configure and run the pool client from Plunge to avoid having to use config files and the commandline.  
 Plunge is available on [github](https://github.com/inuitwallet/plunge/releases/tag/0.5) and comes provided with a Windows installer. (Plunge requires the latest version of [Kivy](http://kivy.org/#download)).  
 There is also an Adnroid version of Plunge that just allows for monitoring of pool statistics, available [here](https://github.com/inuitwallet/plunge_android/releases/latest).  
+More information on installing, running and configuring Plunge can be found on the [forum thread](https://discuss.nubits.com/t/tllp-plunge-gui-beta/2006)
   
   
 It needs to be mentioned that although the pool software is trustless and the user remains in total control of their funds at all times, there are risks involved in liquidity provision.  
